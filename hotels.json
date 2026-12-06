@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Beachfront Sun Hotel", "area": "Golden Mile", "price": 1450, "rating": 4.3, "available": true },
+  { "id": 2, "name": "Umhlanga Palms Lodge", "area": "Umhlanga", "price": 1900, "rating": 4.6, "available": true },
+  { "id": 3, "name": "City Centre Inn", "area": "Durban CBD", "price": 850, "rating": 3.8, "available": true },
+  { "id": 4, "name": "Ballito Bay Retreat", "area": "Ballito", "price": 2300, "rating": 4.7, "available": false },
+  { "id": 5, "name": "Berea Budget Stay", "area": "Berea", "price": 620, "rating": 3.5, "available": true }
+]

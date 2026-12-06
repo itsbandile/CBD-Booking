@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Durban Hotel Booking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Durban Hotel Finder</h1>
+  </header>
+
+  <main>
+    <form id="search-form">
+      <input type="text" id="search-input" placeholder="Search hotels in Durban..." />
+      <label>Max price (R)
+        <input type="number" id="max-price" placeholder="e.g. 1500" />
+      </label>
+      <button type="submit">Search</button>
+    </form>
+
+    <section id="results"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
